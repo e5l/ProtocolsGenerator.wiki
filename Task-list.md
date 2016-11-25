@@ -4,3 +4,4 @@
 4. multiple receivers
 5. backend strategy
 6. interface-receiver unions strategy
+7. cache strategy
